@@ -1,0 +1,21 @@
+animal_id,species,total_points,lat_range_km,lon_range_km,avg_speed_kmh,dominant_activity,home_lat,home_lon,migration_score
+CHE-108,Cheetah,25,73.42,80.83,37.04,resting,-1.6955,37.5924,1.0
+CHE-111,Cheetah,25,66.46,47.02,29.75,moving,-1.8891,38.2458,1.0
+CHE-115,Cheetah,25,62.19,81.58,27.24,moving,-2.7308,37.9139,1.0
+CHE-117,Cheetah,25,53.65,58.52,29.62,resting,-2.0403,38.1552,1.0
+LEO-102,Leopard,25,46.13,67.5,39.11,resting,-2.3273,36.7191,1.0
+LEO-103,Leopard,25,93.74,66.89,27.23,resting,-1.4262,38.2818,1.0
+LEO-110,Leopard,25,70.55,67.36,29.77,moving,-1.403,37.2152,1.0
+LEO-116,Leopard,25,72.36,76.48,26.82,moving,-2.5739,37.7874,1.0
+LIO-101,Lion,25,88.1,51.8,25.13,resting,-1.8449,38.0632,1.0
+LIO-107,Lion,25,75.69,72.6,31.8,resting,-1.2633,37.6833,1.0
+LIO-109,Lion,25,58.59,73.66,27.52,moving,-2.9857,37.118,1.0
+LIO-112,Lion,25,83.72,54.7,34.63,resting,-2.61,36.9279,1.0
+LIO-113,Lion,25,48.81,71.68,27.17,resting,-2.3482,37.7909,1.0
+LIO-119,Lion,25,78.44,71.81,22.79,resting,-2.9119,37.5309,1.0
+SNO-100,Snow Leopard,25,74.98,57.2,22.93,resting,-2.2614,38.4295,1.0
+SNO-104,Snow Leopard,25,66.64,52.91,26.38,moving,-1.1091,37.3246,1.0
+SNO-105,Snow Leopard,25,66.42,61.38,33.08,moving,-1.1636,36.7483,1.0
+SNO-114,Snow Leopard,25,67.18,63.45,32.91,hunting,-1.4286,36.6119,1.0
+TIG-106,Tiger,25,61.07,58.38,21.76,moving,-1.9143,37.6094,1.0
+TIG-118,Tiger,25,71.61,48.25,31.6,moving,-1.493,37.1794,1.0
